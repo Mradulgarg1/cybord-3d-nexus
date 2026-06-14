@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Techfest IIT Bombay 2026 - Cyborg Nexus</title>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+
+#bg{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+nav{
+position:fixed;
+width:100%;
+padding:20px 50px;
+display:flex;
+justify-content:space-between;
+background:rgba(0,0,0,.5);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+color:#00ffff;
+font-size:28px;
+font-weight:bold;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:90px;
+background:linear-gradient(90deg,#00ffff,#9b5cff,#ffffff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+max-width:900px;
+font-size:22px;
+margin-top:20px;
+}
+
+.btn{
+margin-top:30px;
+padding:15px 35px;
+border:none;
+border-radius:50px;
+background:#00ffff;
+font-weight:bold;
+cursor:pointer;
+}
+
+section{
+padding:100px 10%;
+}
+
+h2{
+font-size:50px;
+margin-bottom:40px;
+color:#00ffff;
+text-align:center;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:rgba(255,255,255,.05);
+padding:25px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.03);
+}
+
+.timeline{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.timeline div{
+padding:20px;
+background:rgba(255,255,255,.05);
+border-left:5px solid #00ffff;
+border-radius:10px;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.stat{
+padding:25px;
+text-align:center;
+background:rgba(255,255,255,.05);
+border-radius:20px;
+}
+
+.stat h3{
+font-size:40px;
+color:#00ffff;
+}
+
+footer{
+padding:80px;
+text-align:center;
+}
+</style>
+</head>
+<body>
+
+<canvas id="bg"></canvas>
+
+<nav>
+<div class="logo">TECHFEST IIT BOMBAY</div>
+<div>CYBORG NEXUS 2026</div>
+</nav>
+
+<section class="hero">
+<h1>CYBORG NEXUS</h1>
+<p>
+A futuristic technology experience inspired by AI,
+Robotics, Human Augmentation, Quantum Computing,
+Cyber Security and Space Innovation.
+</p>
+<button class="btn">ENTER THE FUTURE</button>
+</section>
+
+<section>
+<h2>Techfest Impact</h2>
+
+<div class="stats">
+<div class="stat"><h3>180K+</h3><p>Visitors</p></div>
+<div class="stat"><h3>300+</h3><p>Events</p></div>
+<div class="stat"><h3>2500+</h3><p>Colleges</p></div>
+<div class="stat"><h3>Global</h3><p>Participation</p></div>
+</div>
+</section>
+
+<section>
+<h2>Innovation Domains</h2>
+
+<div class="grid">
+<div class="card">Artificial Intelligence</div>
+<div class="card">Machine Learning</div>
+<div class="card">Robotics</div>
+<div class="card">Space Technology</div>
+<div class="card">Cyber Security</div>
+<div class="card">Quantum Computing</div>
+<div class="card">IoT Systems</div>
+<div class="card">Biotechnology</div>
+</div>
+</section>
+
+<section>
+<h2>Future Technology Showcase</h2>
+
+<div class="grid">
+<div class="card">Humanoid Robots</div>
+<div class="card">Neural Interfaces</div>
+<div class="card">Autonomous Vehicles</div>
+<div class="card">AI Assistants</div>
+<div class="card">Smart Cities</div>
+<div class="card">Energy Systems</div>
+<div class="card">Space Missions</div>
+<div class="card">Human Enhancement</div>
+</div>
+</section>
+
+<section>
+<h2>Roadmap To The Future</h2>
+
+<div class="timeline">
+<div><b>2026</b> - Intelligent Automation</div>
+<div><b>2030</b> - Human AI Collaboration</div>
+<div><b>2035</b> - Smart Infrastructure Networks</div>
+<div><b>2040</b> - Autonomous Society Systems</div>
+<div><b>2050</b> - Cyborg Integration Era</div>
+</div>
+</section>
+
+<section>
+<h2>Research Highlights</h2>
+
+<div class="grid">
+<div class="card">AI For Healthcare</div>
+<div class="card">Climate Technology</div>
+<div class="card">Advanced Computing</div>
+<div class="card">Smart Manufacturing</div>
+<div class="card">Space Exploration</div>
+<div class="card">Robotic Intelligence</div>
+<div class="card">Future Energy</div>
+<div class="card">Neural Computing</div>
+</div>
+</section>
+
+<section>
+<h2>Innovation Gallery</h2>
+
+<div class="grid">
+<div class="card">Project Alpha</div>
+<div class="card">Project Nova</div>
+<div class="card">Project Quantum</div>
+<div class="card">Project Titan</div>
+<div class="card">Project Vision</div>
+<div class="card">Project Fusion</div>
+<div class="card">Project Orbit</div>
+<div class="card">Project Zenith</div>
+</div>
+</section>
+
+<section>
+<h2>Frequently Asked Questions</h2>
+
+<div class="timeline">
+<div>Who can participate? — Students & Innovators.</div>
+<div>What domains are featured? — AI, Robotics, Space, Security and more.</div>
+<div>Is this a futuristic concept experience? — Yes.</div>
+<div>Can beginners explore technology? — Absolutely.</div>
+</div>
+</section>
+
+<section>
+<h2>Join The Future</h2>
+
+<div class="grid">
+<div class="card">
+<h3>Register Interest</h3>
+<p>Become a part of tomorrow's innovation ecosystem.</p>
+</div>
+
+<div class="card">
+<h3>Collaborate</h3>
+<p>Connect with technology enthusiasts and creators.</p>
+</div>
+
+<div class="card">
+<h3>Build</h3>
+<p>Create solutions that shape the future.</p>
+</div>
+</div>
+</section>
+
+<footer>
+<h2>TECHFEST IIT BOMBAY 2026</h2>
+<p>CYBORG NEXUS • FUTURE INSPIRED CONCEPT</p>
+</footer>
+
+<script>
+const scene=new THREE.Scene();
+const camera=new THREE.PerspectiveCamera(
+75,
+window.innerWidth/window.innerHeight,
+0.1,
+1000
+);
+
+const renderer=new THREE.WebGLRenderer({
+canvas:document.getElementById("bg"),
+alpha:true
+});
+
+renderer.setSize(
+window.innerWidth,
+window.innerHeight
+);
+
+const geometry=
+new THREE.TorusKnotGeometry(
+1,
+0.3,
+150,
+20
+);
+
+const material=
+new THREE.MeshNormalMaterial();
+
+const mesh=
+new THREE.Mesh(
+geometry,
+material
+);
+
+scene.add(mesh);
+
+camera.position.z=4;
+
+function animate(){
+requestAnimationFrame(animate);
+
+mesh.rotation.x+=0.005;
+mesh.rotation.y+=0.008;
+
+renderer.render(scene,camera);
+}
+
+animate();
+
+window.addEventListener(
+'resize',
+()=>{
+camera.aspect=
+window.innerWidth/window.innerHeight;
+
+camera.updateProjectionMatrix();
+
+renderer.setSize(
+window.innerWidth,
+window.innerHeight
+);
+}
+);
+</script>
+
+</body>
+</html>
